@@ -1,0 +1,4 @@
+#WAP to input two numbers from user and show their average
+a = float(input("Enter fisrt number:"))
+b = float(input("Enter second number:"))
+print("average of the numbers is:",(a+b)/2)
